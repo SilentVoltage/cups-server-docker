@@ -26,7 +26,7 @@ env:
   DOCKERHUB_IMAGE: ${{ vars.DOCKERHUB_NAMESPACE }}/cups-server
   PLATFORMS: linux/amd64,linux/arm64
   CUPS_DRIVER_PACKAGES: ${{ vars.CUPS_DRIVER_PACKAGES || 'printer-driver-cups-pdf printer-driver-gutenprint printer-driver-escpr foomatic-db-compressed-ppds' }}
-  RUFF_VERSION: "0.17.6"
+  RUFF_VERSION: "0.17.7"
   TRIVY_VERSION: "v0.77.0"
   GITLEAKS_VERSION: "8.30.1"
 
